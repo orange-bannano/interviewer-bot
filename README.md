@@ -1,3 +1,6 @@
+### Note:
+Every feature works apart from round robin groupchat of interviewer and candidate, facing timeout in open router LLMs, unable to fine tune timeout, and print question. Given some time it would have been done.
+
 # 🚀 Domain-Specific Agentic Interview System  
 ### One-Page Abstract (Hackathon Showcase)
 
