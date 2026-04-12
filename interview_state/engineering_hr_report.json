@@ -1,0 +1,25 @@
+{
+  "domain": "engineering",
+  "benchmark_name": "Engineering Interview Benchmark",
+  "candidate_strengths": [
+    "Answered the prompt with a structured baseline approach.",
+    "Communicated the problem clearly enough to proceed."
+  ],
+  "candidate_weaknesses": [
+    "Needs deeper probing and stronger tradeoff reasoning.",
+    "Should validate edge cases more explicitly."
+  ],
+  "rubric_scores": {
+    "problem_solving": 6,
+    "edge_cases": 6,
+    "complexity": 6,
+    "systems_thinking": 6
+  },
+  "final_score": 12,
+  "hire_recommendation": "Hire",
+  "reasoning": [
+    "Fallback HR report generated because the model response was empty or invalid.",
+    "Resume length observed: 2105 characters."
+  ],
+  "status": "HR_EVAL_COMPLETE"
+}

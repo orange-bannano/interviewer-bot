@@ -1,0 +1,118 @@
+{
+  "domain": "engineering",
+  "benchmark": {
+    "domain": "engineering",
+    "total_score": 20,
+    "criteria": [
+      {
+        "name": "problem_solving",
+        "description": "Correctness, algorithm choice, and approach quality",
+        "max_score": 10,
+        "weight": 0.3,
+        "levels": {
+          "poor": "No clear approach.",
+          "average": "Brute force solution only.",
+          "good": "Optimized solution with minor inefficiencies.",
+          "excellent": "Optimal solution with clear reasoning."
+        }
+      },
+      {
+        "name": "edge_cases",
+        "description": "Completeness of boundary conditions and failure modes",
+        "max_score": 10,
+        "weight": 0.3,
+        "levels": {
+          "poor": "Misses edge cases.",
+          "average": "Identifies few edge cases.",
+          "good": "Covers most edge cases.",
+          "excellent": "Thorough and proactive edge case handling."
+        }
+      },
+      {
+        "name": "complexity",
+        "description": "Time / space complexity and tradeoffs",
+        "max_score": 10,
+        "weight": 0.2,
+        "levels": {
+          "poor": "Incorrect or missing complexity analysis.",
+          "average": "Partial analysis with errors.",
+          "good": "Mostly correct analysis.",
+          "excellent": "Accurate and well-explained."
+        }
+      },
+      {
+        "name": "systems_thinking",
+        "description": "Scaling, maintainability, bottlenecks, and design tradeoffs",
+        "max_score": 10,
+        "weight": 0.2,
+        "levels": {
+          "poor": "Does not consider real-world tradeoffs.",
+          "average": "Basic system considerations only.",
+          "good": "Reasonable design and tradeoff awareness.",
+          "excellent": "Strong architecture and scalability reasoning."
+        }
+      }
+    ],
+    "communication_metrics": {
+      "clarity": "Explains logic step-by-step.",
+      "debugging": "Ability to identify and fix issues.",
+      "tradeoffs": "Explains design decisions."
+    },
+    "grading_rules": {
+      "strong_hire": ">= 16",
+      "hire": "12-15",
+      "no_hire": "< 12"
+    },
+    "rubric_name": null,
+    "scoring_scale": null,
+    "interview_style": null,
+    "notes": []
+  },
+  "question_bank": {
+    "leetcode_questions": [
+      {
+        "id": "DSA_006",
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "description": "Given an array of integers nums and an integer target, return indices of the two numbers such that they add up to target.",
+        "constraints": "2 <= nums.length <= 10^4"
+      },
+      {
+        "id": "DSA_001",
+        "title": "Reverse a Linked List",
+        "difficulty": "Easy",
+        "topic": "Linked List",
+        "description": "Given the head of a singly linked list, reverse the list, and return the reversed list."
+      },
+      {
+        "id": "DSA_002",
+        "title": "Three Sum",
+        "difficulty": "Medium",
+        "topic": "Arrays & Hashing",
+        "description": "Given an integer array nums, return all the triplets [nums[i], nums[j], nums[k]] such that i != j, i != k, and j != k, and nums[i] + nums[j] + nums[k] == 0."
+      },
+      {
+        "id": "DSA_003",
+        "title": "Binary Tree Maximum Path Sum",
+        "difficulty": "Hard",
+        "topic": "Trees",
+        "description": "A path in a binary tree is a sequence of nodes where each pair of adjacent nodes in the sequence has an edge connecting them. Find the maximum path sum."
+      },
+      {
+        "id": "DSA_004",
+        "title": "Longest Increasing Subsequence",
+        "difficulty": "Medium",
+        "topic": "Dynamic Programming",
+        "description": "Given an integer array nums, return the length of the longest strictly increasing subsequence."
+      },
+      {
+        "id": "DSA_005",
+        "title": "Kth Largest Element in an Array",
+        "difficulty": "Medium",
+        "topic": "Heap",
+        "description": "Given an integer array nums and an integer k, return the kth largest element in the array."
+      }
+    ]
+  },
+  "transcript": "{\n  \"interviewer\": \"Fallback interviewer activated for engineering.\",\n  \"question\": {\n    \"id\": \"DSA_006\",\n    \"title\": \"Two Sum\",\n    \"difficulty\": \"Easy\",\n    \"description\": \"Given an array of integers nums and an integer target, return indices of the two numbers such that they add up to target.\",\n    \"constraints\": \"2 <= nums.length <= 10^4\"\n  },\n  \"candidate\": \"Fallback response path used because the live LLM response was empty or unavailable.\",\n  \"MARKING_REPORT\": {\n    \"domain\": \"engineering\",\n    \"rubric_scores\": {\n      \"problem_solving\": 6,\n      \"edge_cases\": 6,\n      \"complexity\": 6,\n      \"systems_thinking\": 6\n    },\n    \"candidate_strengths\": [\n      \"Answered the prompt with a structured baseline approach.\",\n      \"Communicated the problem clearly enough to proceed.\"\n    ],\n    \"candidate_weaknesses\": [\n      \"Needs deeper probing and stronger tradeoff reasoning.\",\n      \"Should validate edge cases more explicitly.\"\n    ],\n    \"reasoning\": {\n      \"problem_solving\": \"Fallback synthesis for criterion 'problem_solving' based on the selected question and resume context.\",\n      \"edge_cases\": \"Fallback synthesis for criterion 'edge_cases' based on the selected question and resume context.\",\n      \"complexity\": \"Fallback synthesis for criterion 'complexity' based on the selected question and resume context.\",\n      \"systems_thinking\": \"Fallback synthesis for criterion 'systems_thinking' based on the selected question and resume context.\"\n    },\n    \"final_score\": 12,\n    \"status\": \"INTERVIEW_COMPLETE\"\n  },\n  \"termination\": \"INTERVIEW_COMPLETE\"\n}"
+}

@@ -1,0 +1,64 @@
+{
+  "domain": "engineering",
+  "total_score": 20,
+  "criteria": [
+    {
+      "name": "problem_solving",
+      "description": "Correctness, algorithm choice, and approach quality",
+      "max_score": 10,
+      "weight": 0.3,
+      "levels": {
+        "poor": "No clear approach.",
+        "average": "Brute force solution only.",
+        "good": "Optimized solution with minor inefficiencies.",
+        "excellent": "Optimal solution with clear reasoning."
+      }
+    },
+    {
+      "name": "edge_cases",
+      "description": "Completeness of boundary conditions and failure modes",
+      "max_score": 10,
+      "weight": 0.3,
+      "levels": {
+        "poor": "Misses edge cases.",
+        "average": "Identifies few edge cases.",
+        "good": "Covers most edge cases.",
+        "excellent": "Thorough and proactive edge case handling."
+      }
+    },
+    {
+      "name": "complexity",
+      "description": "Time / space complexity and tradeoffs",
+      "max_score": 10,
+      "weight": 0.2,
+      "levels": {
+        "poor": "Incorrect or missing complexity analysis.",
+        "average": "Partial analysis with errors.",
+        "good": "Mostly correct analysis.",
+        "excellent": "Accurate and well-explained."
+      }
+    },
+    {
+      "name": "systems_thinking",
+      "description": "Scaling, maintainability, bottlenecks, and design tradeoffs",
+      "max_score": 10,
+      "weight": 0.2,
+      "levels": {
+        "poor": "Does not consider real-world tradeoffs.",
+        "average": "Basic system considerations only.",
+        "good": "Reasonable design and tradeoff awareness.",
+        "excellent": "Strong architecture and scalability reasoning."
+      }
+    }
+  ],
+  "communication_metrics": {
+    "clarity": "Explains logic step-by-step.",
+    "debugging": "Ability to identify and fix issues.",
+    "tradeoffs": "Explains design decisions."
+  },
+  "grading_rules": {
+    "strong_hire": ">= 16",
+    "hire": "12-15",
+    "no_hire": "< 12"
+  }
+}

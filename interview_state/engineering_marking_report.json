@@ -1,0 +1,25 @@
+{
+  "domain": "engineering",
+  "rubric_scores": {
+    "problem_solving": 6,
+    "edge_cases": 6,
+    "complexity": 6,
+    "systems_thinking": 6
+  },
+  "candidate_strengths": [
+    "Answered the prompt with a structured baseline approach.",
+    "Communicated the problem clearly enough to proceed."
+  ],
+  "candidate_weaknesses": [
+    "Needs deeper probing and stronger tradeoff reasoning.",
+    "Should validate edge cases more explicitly."
+  ],
+  "reasoning": {
+    "problem_solving": "Fallback synthesis for criterion 'problem_solving' based on the selected question and resume context.",
+    "edge_cases": "Fallback synthesis for criterion 'edge_cases' based on the selected question and resume context.",
+    "complexity": "Fallback synthesis for criterion 'complexity' based on the selected question and resume context.",
+    "systems_thinking": "Fallback synthesis for criterion 'systems_thinking' based on the selected question and resume context."
+  },
+  "final_score": 12,
+  "status": "INTERVIEW_COMPLETE"
+}
