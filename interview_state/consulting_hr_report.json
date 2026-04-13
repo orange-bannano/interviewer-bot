@@ -1,0 +1,25 @@
+{
+  "domain": "consulting",
+  "benchmark_name": "Consulting Interview Benchmark",
+  "candidate_strengths": [
+    "Answered the prompt with a structured baseline approach.",
+    "Communicated the problem clearly enough to proceed."
+  ],
+  "candidate_weaknesses": [
+    "Needs deeper probing and stronger tradeoff reasoning.",
+    "Should validate edge cases more explicitly."
+  ],
+  "rubric_scores": {
+    "frameworking": 7,
+    "hypothesis_quality": 7,
+    "quantitative_reasoning": 7,
+    "communication": 7
+  },
+  "final_score": 14,
+  "hire_recommendation": "Hire",
+  "reasoning": [
+    "Fallback HR report generated because the model response was empty or invalid.",
+    "Resume length observed: 2105 characters."
+  ],
+  "status": "HR_EVAL_COMPLETE"
+}

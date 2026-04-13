@@ -1,0 +1,106 @@
+{
+  "domain": "consulting",
+  "benchmark": {
+    "domain": "consulting",
+    "total_score": 20,
+    "criteria": [
+      {
+        "name": "frameworking",
+        "description": "MECE structure, decomposition, and issue trees",
+        "max_score": 10,
+        "weight": 0.3,
+        "levels": {
+          "poor": "No clear structure, random ideas.",
+          "average": "Basic structure but overlapping or missing components.",
+          "good": "Mostly MECE with minor gaps.",
+          "excellent": "Clean, logical, fully MECE breakdown."
+        }
+      },
+      {
+        "name": "hypothesis_quality",
+        "description": "Clear, testable, business-relevant hypotheses",
+        "max_score": 10,
+        "weight": 0.3,
+        "levels": {
+          "poor": "No useful hypothesis.",
+          "average": "Generic or weak hypotheses.",
+          "good": "Relevant hypotheses with some depth.",
+          "excellent": "Sharp, testable, and business-relevant."
+        }
+      },
+      {
+        "name": "quantitative_reasoning",
+        "description": "Math accuracy, estimation, and sanity checks",
+        "max_score": 10,
+        "weight": 0.2,
+        "levels": {
+          "poor": "Incorrect math or no attempt.",
+          "average": "Some correct steps but errors present.",
+          "good": "Mostly accurate calculations.",
+          "excellent": "Accurate, fast, and clearly explained."
+        }
+      },
+      {
+        "name": "communication",
+        "description": "Concise synthesis and executive presence",
+        "max_score": 10,
+        "weight": 0.2,
+        "levels": {
+          "poor": "Unclear or disorganized.",
+          "average": "Understandable but rough.",
+          "good": "Clear and coherent.",
+          "excellent": "Excellent executive-style communication."
+        }
+      }
+    ],
+    "communication_metrics": {
+      "clarity": "How clearly the candidate explains ideas.",
+      "structure": "Logical flow of thought.",
+      "confidence": "Professional tone and assertiveness."
+    },
+    "grading_rules": {
+      "strong_hire": ">= 16",
+      "hire": "12-15",
+      "no_hire": "< 12"
+    },
+    "rubric_name": null,
+    "scoring_scale": null,
+    "interview_style": null,
+    "notes": []
+  },
+  "question_bank": {
+    "consulting_case_bank": [
+      {
+        "id": "CONS_001",
+        "type": "Market Entry",
+        "client": "Premium European Chocolate Manufacturer",
+        "case_prompt": "The client wants to enter the Southeast Asian market. How would you evaluate the attractiveness of this move and what entry strategy would you recommend?"
+      },
+      {
+        "id": "CONS_002",
+        "type": "Profitability",
+        "client": "Domestic Airline",
+        "case_prompt": "A major domestic airline has seen a 15% decline in profits over the last 18 months despite steady passenger numbers. Identify the root causes."
+      },
+      {
+        "id": "CONS_003",
+        "type": "Guesstimate",
+        "client": "N/A",
+        "case_prompt": "Estimate the total number of square meters of glass used in the skyscrapers of Manhattan."
+      },
+      {
+        "id": "CONS_004",
+        "type": "M&A",
+        "client": "Private Equity Firm",
+        "case_prompt": "Our client is considering acquiring a mid-sized cloud service provider. What key areas of due diligence should we focus on to justify the valuation?"
+      },
+      {
+        "id": "CONS_005",
+        "type": "Growth Strategy",
+        "client": "Subscription SaaS Startup",
+        "case_prompt": "A B2B SaaS company has hit a plateau in user acquisition. Should they pivot to a freemium model or focus on increasing the Life Time Value (LTV) of existing enterprise clients?"
+      }
+    ]
+  },
+  "transcript": "{\n  \"interviewer\": \"Fallback interviewer activated for consulting.\",\n  \"question\": {\n    \"id\": \"CONS_001\",\n    \"type\": \"Market Entry\",\n    \"client\": \"Premium European Chocolate Manufacturer\",\n    \"case_prompt\": \"The client wants to enter the Southeast Asian market. How would you evaluate the attractiveness of this move and what entry strategy would you recommend?\"\n  },\n  \"candidate\": \"Fallback response path used because the live LLM response was empty or unavailable.\",\n  \"MARKING_REPORT\": {\n    \"domain\": \"consulting\",\n    \"rubric_scores\": {\n      \"frameworking\": 7,\n      \"hypothesis_quality\": 7,\n      \"quantitative_reasoning\": 7,\n      \"communication\": 7\n    },\n    \"candidate_strengths\": [\n      \"Answered the prompt with a structured baseline approach.\",\n      \"Communicated the problem clearly enough to proceed.\"\n    ],\n    \"candidate_weaknesses\": [\n      \"Needs deeper probing and stronger tradeoff reasoning.\",\n      \"Should validate edge cases more explicitly.\"\n    ],\n    \"reasoning\": {\n      \"frameworking\": \"Fallback synthesis for criterion 'frameworking' based on the selected question and resume context.\",\n      \"hypothesis_quality\": \"Fallback synthesis for criterion 'hypothesis_quality' based on the selected question and resume context.\",\n      \"quantitative_reasoning\": \"Fallback synthesis for criterion 'quantitative_reasoning' based on the selected question and resume context.\",\n      \"communication\": \"Fallback synthesis for criterion 'communication' based on the selected question and resume context.\"\n    },\n    \"final_score\": 14,\n    \"status\": \"INTERVIEW_COMPLETE\"\n  },\n  \"termination\": \"INTERVIEW_COMPLETE\"\n}"
+}

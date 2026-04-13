@@ -1,0 +1,68 @@
+{
+  "domain": "consulting",
+  "total_score": 20,
+  "criteria": [
+    {
+      "name": "frameworking",
+      "description": "MECE structure, decomposition, and issue trees",
+      "max_score": 10,
+      "weight": 0.3,
+      "levels": {
+        "poor": "No clear structure, random ideas.",
+        "average": "Basic structure but overlapping or missing components.",
+        "good": "Mostly MECE with minor gaps.",
+        "excellent": "Clean, logical, fully MECE breakdown."
+      }
+    },
+    {
+      "name": "hypothesis_quality",
+      "description": "Clear, testable, business-relevant hypotheses",
+      "max_score": 10,
+      "weight": 0.3,
+      "levels": {
+        "poor": "No useful hypothesis.",
+        "average": "Generic or weak hypotheses.",
+        "good": "Relevant hypotheses with some depth.",
+        "excellent": "Sharp, testable, and business-relevant."
+      }
+    },
+    {
+      "name": "quantitative_reasoning",
+      "description": "Math accuracy, estimation, and sanity checks",
+      "max_score": 10,
+      "weight": 0.2,
+      "levels": {
+        "poor": "Incorrect math or no attempt.",
+        "average": "Some correct steps but errors present.",
+        "good": "Mostly accurate calculations.",
+        "excellent": "Accurate, fast, and clearly explained."
+      }
+    },
+    {
+      "name": "communication",
+      "description": "Concise synthesis and executive presence",
+      "max_score": 10,
+      "weight": 0.2,
+      "levels": {
+        "poor": "Unclear or disorganized.",
+        "average": "Understandable but rough.",
+        "good": "Clear and coherent.",
+        "excellent": "Excellent executive-style communication."
+      }
+    }
+  ],
+  "communication_metrics": {
+    "clarity": "How clearly the candidate explains ideas.",
+    "structure": "Logical flow of thought.",
+    "confidence": "Professional tone and assertiveness."
+  },
+  "grading_rules": {
+    "strong_hire": ">= 16",
+    "hire": "12-15",
+    "no_hire": "< 12"
+  },
+  "rubric_name": null,
+  "scoring_scale": null,
+  "interview_style": null,
+  "notes": []
+}

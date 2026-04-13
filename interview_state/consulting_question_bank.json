@@ -1,0 +1,34 @@
+{
+  "consulting_case_bank": [
+    {
+      "id": "CONS_001",
+      "type": "Market Entry",
+      "client": "Premium European Chocolate Manufacturer",
+      "case_prompt": "The client wants to enter the Southeast Asian market. How would you evaluate the attractiveness of this move and what entry strategy would you recommend?"
+    },
+    {
+      "id": "CONS_002",
+      "type": "Profitability",
+      "client": "Domestic Airline",
+      "case_prompt": "A major domestic airline has seen a 15% decline in profits over the last 18 months despite steady passenger numbers. Identify the root causes."
+    },
+    {
+      "id": "CONS_003",
+      "type": "Guesstimate",
+      "client": "N/A",
+      "case_prompt": "Estimate the total number of square meters of glass used in the skyscrapers of Manhattan."
+    },
+    {
+      "id": "CONS_004",
+      "type": "M&A",
+      "client": "Private Equity Firm",
+      "case_prompt": "Our client is considering acquiring a mid-sized cloud service provider. What key areas of due diligence should we focus on to justify the valuation?"
+    },
+    {
+      "id": "CONS_005",
+      "type": "Growth Strategy",
+      "client": "Subscription SaaS Startup",
+      "case_prompt": "A B2B SaaS company has hit a plateau in user acquisition. Should they pivot to a freemium model or focus on increasing the Life Time Value (LTV) of existing enterprise clients?"
+    }
+  ]
+}

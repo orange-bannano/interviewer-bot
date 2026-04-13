@@ -1,5 +1,20 @@
 {
   "subject_line": "Interview Feedback and Next Steps",
-  "sanitized_body": "Good effort overall. You show promise, and a few targeted improvements will make a real difference.\n\nStrengths:\n- Answered the prompt with a structured baseline approach.\n- Communicated the problem clearly enough to proceed.\n\nAreas to improve:\n- Needs deeper probing and stronger tradeoff reasoning.\n- Should validate edge cases more explicitly.\n\nRecommended next steps:\n- Practice structured explanations\n- Rehearse with timed mock interviews\n- Review one or two weak topics in depth",
+  "greeting": "Hello,",
+  "strengths": [
+    "Answered the prompt with a structured baseline approach.",
+    "Communicated the problem clearly enough to proceed."
+  ],
+  "growth_areas": [
+    "Needs deeper probing and stronger tradeoff reasoning.",
+    "Should validate edge cases more explicitly."
+  ],
+  "next_steps": [
+    "Practice structured explanations under time pressure.",
+    "Rehearse with a mock interview focused on your weaker areas.",
+    "Review one or two topics in depth and explain them back out loud."
+  ],
+  "encouragement": "Good effort overall. You show promise, and a few targeted improvements will make a real difference.",
+  "sanitized_body": "Hello,\n\nGood effort overall. You show promise, and a few targeted improvements will make a real difference.\n\nWhat went well\n- Answered the prompt with a structured baseline approach.\n- Communicated the problem clearly enough to proceed.\n\nAreas to improve\n- Needs deeper probing and stronger tradeoff reasoning.\n- Should validate edge cases more explicitly.\n\nRecommended next steps\n- Practice structured explanations under time pressure.\n- Rehearse with a mock interview focused on your weaker areas.\n- Review one or two topics in depth and explain them back out loud.",
   "status": "FEEDBACK_COMPLETE"
 }

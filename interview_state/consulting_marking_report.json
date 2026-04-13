@@ -1,0 +1,25 @@
+{
+  "domain": "consulting",
+  "rubric_scores": {
+    "frameworking": 7,
+    "hypothesis_quality": 7,
+    "quantitative_reasoning": 7,
+    "communication": 7
+  },
+  "candidate_strengths": [
+    "Answered the prompt with a structured baseline approach.",
+    "Communicated the problem clearly enough to proceed."
+  ],
+  "candidate_weaknesses": [
+    "Needs deeper probing and stronger tradeoff reasoning.",
+    "Should validate edge cases more explicitly."
+  ],
+  "reasoning": {
+    "frameworking": "Fallback synthesis for criterion 'frameworking' based on the selected question and resume context.",
+    "hypothesis_quality": "Fallback synthesis for criterion 'hypothesis_quality' based on the selected question and resume context.",
+    "quantitative_reasoning": "Fallback synthesis for criterion 'quantitative_reasoning' based on the selected question and resume context.",
+    "communication": "Fallback synthesis for criterion 'communication' based on the selected question and resume context."
+  },
+  "final_score": 14,
+  "status": "INTERVIEW_COMPLETE"
+}
